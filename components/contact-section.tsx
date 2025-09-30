@@ -10,8 +10,8 @@ export function ContactSection() {
         <Card>
           <CardContent className="p-8 text-center space-y-6">
             <p className="text-lg text-muted-foreground">
-              Tôi luôn tìm kiếm những cơ hội mới và sẵn sàng lắng nghe từ bạn. Vui lòng liên hệ với tôi qua email hoặc
-              kết nối trên mạng xã hội.
+              Mình luôn sẵn sàng cho những cơ hội mới và rất mong nhận được liên hệ từ bạn. Bạn có thể gửi email cho mình hoặc
+              kết nối qua mạng xã hội.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Button asChild size="lg" className="w-full sm:w-auto">
